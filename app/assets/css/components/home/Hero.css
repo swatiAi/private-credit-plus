@@ -1,0 +1,44 @@
+.heroSec {
+  @apply relative overflow-hidden bg-deep-black
+  bg-cover bg-center bg-no-repeat
+  min-h-[620px];
+  background-image: url("/images/home/hero-bg.webp");
+}
+
+.heroSec__wrap {
+  @apply relative flex w-full min-h-[620px];
+  z-index: 2;
+}
+
+.heroSec__content {
+  @apply flex w-full max-w-[1500px] flex-col justify-center
+  py-16 sm:py-20 lg:py-24 xl:py-28;
+}
+
+.heroSec__title {
+  @apply m-0 max-w-full uppercase;
+}
+
+.heroSec__titleLine {
+  @apply block font-bold leading-none tracking-[-0.03em]
+  text-[40px]
+  sm:text-[56px] sm:leading-[0.96]
+  lg:text-[72px]
+  xl:text-[88px]
+  2xl:text-[104px];
+}
+
+.heroSec__titleLine--white {
+  @apply text-white tracking-[-0.01em];
+}
+
+.heroSec__titleLine--accent {
+  @apply italic tracking-[-0.01em] text-accent;
+}
+
+.heroSec__actions {
+  @apply mt-6 flex w-full flex-col items-start gap-4
+  sm:mt-8 sm:w-auto sm:gap-5
+  lg:mt-10 lg:flex-row lg:flex-wrap lg:items-center lg:gap-8
+  xl:mt-12 xl:gap-14;
+}

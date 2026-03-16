@@ -1,0 +1,112 @@
+.aboutPage {
+  @apply w-full;
+}
+
+/* ===== Hero ===== */
+
+.abHero {
+  @apply relative h-[320px] w-full overflow-hidden md:h-[500px];
+}
+
+.abHero__img {
+  @apply h-full w-full object-cover object-center;
+}
+
+/* ===== Intro ===== */
+
+.abIntro {
+  @apply relative overflow-hidden bg-surface-light bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/about/about-bg.webp");
+}
+
+.abIntro__overlay {
+  @apply relative w-full bg-white/75;
+}
+
+.abIntro__wrap {
+  @apply py-16 sm:py-20 lg:py-24 xl:py-28;
+}
+
+.abIntro__content {
+  @apply mx-auto max-w-[980px] text-center;
+}
+
+.abIntro__title {
+  @apply m-0 text-[36px] font-extrabold uppercase leading-[0.95] tracking-[-0.05em] text-deep-black sm:text-[48px] md:text-[58px] lg:text-[72px] xl:text-[80px];
+}
+
+.abIntro__accent {
+  @apply inline text-primary;
+}
+
+.abIntro__text {
+  @apply mx-auto mt-8 max-w-[1180px] space-y-5 text-center text-[14px] leading-[1.95] text-black/70 sm:mt-10 sm:text-[15px] lg:space-y-6;
+}
+
+.abIntro__buttons {
+  @apply mt-8 flex flex-col items-center justify-center gap-4 sm:mt-10 sm:flex-row sm:flex-wrap sm:gap-5;
+}
+
+.abBtn {
+  @apply inline-flex w-full min-w-0 items-center justify-center px-8 py-4 text-[14px] font-semibold uppercase no-underline transition-all duration-300 sm:min-w-[220px] sm:w-auto;
+}
+
+.abBtn--lime {
+  @apply bg-accent text-deep-black;
+}
+
+.abBtn--purple {
+  @apply bg-primary text-white;
+}
+
+/* ===== Cards ===== */
+
+.abCards {
+  @apply mt-12 grid grid-cols-1 gap-6 sm:mt-14 md:grid-cols-2 lg:mt-16 lg:gap-8;
+}
+
+.abCard {
+  @apply block overflow-hidden no-underline transition-transform duration-500 ease-in-out;
+}
+
+.abCard:hover {
+  @apply lg:-translate-y-[6px];
+}
+
+.abCard__imageWrap {
+  @apply w-full overflow-hidden;
+}
+
+.abCard__img {
+  @apply h-[260px] w-full object-cover sm:h-[300px] lg:h-[340px] xl:h-[380px];
+}
+
+.abCard__bottom {
+  @apply flex items-center justify-between px-6 py-6 sm:px-8 sm:py-8;
+}
+
+.abCard__title {
+  @apply m-0 text-[28px] font-extrabold uppercase leading-none sm:text-[36px] lg:text-[42px] xl:text-[48px];
+}
+
+.abCard__arrow {
+  @apply flex h-14 w-14 items-center justify-center rounded-full border-2 text-[28px] sm:h-16 sm:w-16 sm:text-[32px];
+}
+
+.abCard--lime {
+  @apply bg-accent;
+}
+
+.abCard--lime .abCard__title,
+.abCard--lime .abCard__arrow {
+  @apply border-deep-black text-deep-black;
+}
+
+.abCard--purple {
+  @apply bg-primary;
+}
+
+.abCard--purple .abCard__title,
+.abCard--purple .abCard__arrow {
+  @apply border-white text-white;
+}

@@ -1,0 +1,16 @@
+.hmInsightBand {
+  @apply relative overflow-hidden bg-deep-black
+  bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/home/expect-bg.webp");
+}
+
+.hmInsightBand__overlay {
+  @apply relative w-full px-4 py-10 sm:px-6 sm:py-12 md:py-14 lg:py-16 xl:py-20;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(107, 43, 255, 0.12) 0%,
+      rgba(107, 43, 255, 0) 62%
+    ),
+    rgba(15, 9, 6, 0.35);
+}

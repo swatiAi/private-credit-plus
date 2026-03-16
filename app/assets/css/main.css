@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=swap");
+
+@import "tailwindcss";
+
+@import "./components/Navbar.css";
+@import "./components/Footer.css";
+@import "./components/Button.css";
+@import "./components/home/Hero.css";
+@import "./components/home/Numbers.css";
+@import "./components/home/About.css";
+@import "./components/home/Speakers.css";
+@import "./components/home/Expect.css";
+@import "./components/home/InsightBand.css";
+@import "./components/home/AdvisoryCouncil.css";
+@import "./components/home/Themes.css";
+@import "./components/home/WhoMeet.css";
+@import "./components/home/Participants.css";
+@import "./components/home/Venue.css";
+@import "./components/shared/ContactSignup.css";
+@import "./components/about/AboutPage.css";
+@import "./components/sponsor/SponsorPage.css";
+@import "./components/attend/AttendPage.css";
+@import "./components/speakers/SpeakersPage.css";
+@import "./components/partner/PartnerPage.css";
+
+
+:root {
+  --font-sans-primary: "Plus Jakarta Sans", sans-serif;
+  --font-display-primary: "Montserrat", sans-serif;
+
+  --color-bg-dark: #1e1e1e;
+  --color-accent: #d0fd51;
+  --color-primary: #4a1bc4;
+  --color-deep-black: #0f0906;
+  --color-black-soft: #050505;
+  --color-surface-light: #f4f4f4;
+  --color-speaker-placeholder: #d8c2c2;
+  --color-expect-card: rgba(56, 18, 155, 0.94);
+  --color-frosted-badge: rgba(95, 95, 95, 0.45);
+
+  --color-foreground-primary: #ffffff;
+  --color-foreground-secondary: #ffffff;
+  --color-background-primary: #0f0906;
+
+  --primary-gradient: linear-gradient(90deg, #4a1bc4 0%, #6b2bff 100%);
+  --secondary-gradient: linear-gradient(90deg, #d0fd51 0%, #b8ef24 100%);
+  --gradient-council-overlay: linear-gradient(
+    180deg,
+    rgba(15, 9, 6, 0) 36%,
+    rgba(15, 9, 6, 0.15) 52%,
+    rgba(15, 9, 6, 0.72) 74%,
+    rgba(15, 9, 6, 0.96) 100%
+  );
+  --gradient-expect-hover: linear-gradient(
+    180deg,
+    rgba(22, 8, 74, 0.1) 0%,
+    rgba(32, 12, 102, 0.22) 25%,
+    rgba(45, 18, 145, 0.6) 58%,
+    rgba(55, 22, 170, 0.96) 100%
+  );
+
+  --shadow-primary-gradient: 0px -1px 4px 0px rgba(255, 255, 255, 0.18) inset;
+  --shadow-secondary-gradient-inner: 0px -1px 4px 0px rgba(255, 255, 255, 0.18) inset;
+  --shadow-secondary-gradient-drop: 0px 8px 24px rgba(208, 253, 81, 0.2);
+  --shadow-frosted-badge: 0px 4px 16px rgba(0, 0, 0, 0.18);
+}
+
+@theme inline {
+  --font-sans: var(--font-sans-primary);
+  --font-display: var(--font-display-primary);
+
+  --breakpoint-3xl: 1600px;
+
+  --color-bg-dark: var(--color-bg-dark);
+  --color-accent: var(--color-accent);
+  --color-primary: var(--color-primary);
+  --color-deep-black: var(--color-deep-black);
+  --color-black-soft: var(--color-black-soft);
+  --color-surface-light: var(--color-surface-light);
+  --color-speaker-placeholder: var(--color-speaker-placeholder);
+  --color-expect-card: var(--color-expect-card);
+  --color-frosted-badge: var(--color-frosted-badge);
+  --color-foreground-primary: var(--color-foreground-primary);
+  --color-foreground-secondary: var(--color-foreground-secondary);
+  --color-background-primary: var(--color-background-primary);
+
+  --background-image-primary-gradient: var(--primary-gradient);
+  --background-image-secondary-gradient: var(--secondary-gradient);
+  --background-image-council-overlay: var(--gradient-council-overlay);
+  --background-image-expect-hover: var(--gradient-expect-hover);
+
+  --shadow-primary-gradient: var(--shadow-primary-gradient);
+  --shadow-secondary-gradient-inner: var(--shadow-secondary-gradient-inner);
+  --shadow-secondary-gradient-drop: var(--shadow-secondary-gradient-drop);
+  --shadow-frosted-badge: var(--shadow-frosted-badge);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark font-sans text-foreground-primary;
+  }
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-[1400px] px-4 sm:px-6 lg:px-8 3xl:max-w-[1600px];
+  }
+
+  .text-gradient {
+    @apply bg-primary-gradient bg-clip-text text-transparent;
+    -webkit-background-clip: text;
+  }
+}

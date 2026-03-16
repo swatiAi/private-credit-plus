@@ -1,0 +1,55 @@
+.nb {
+  @apply w-full;
+}
+
+.nbTop {
+  @apply bg-[var(--color-bg-dark)];
+}
+
+.nbTop__wrap {
+  @apply flex min-h-[118px] flex-col items-center justify-center gap-5 py-5 lg:flex-row lg:justify-between lg:gap-6 lg:py-0;
+}
+
+.nbBrand {
+  @apply inline-flex shrink-0 items-center;
+}
+
+.nbBrand__logo {
+  @apply h-auto w-[160px] object-contain sm:w-[180px] lg:w-[230px];
+}
+
+.nbMeta {
+  @apply flex flex-col items-center justify-center gap-3 text-center lg:flex-1 lg:flex-row lg:gap-30;
+}
+
+.nbMeta__date {
+  @apply m-0 text-[22px] font-light leading-none tracking-[-0.01em] text-accent sm:text-[28px] lg:text-[42px];
+}
+
+.nbMeta__location {
+  @apply m-0 text-[24px] font-bold leading-none tracking-[-0.03em] text-accent sm:text-[30px] lg:text-[42px];
+}
+
+.nbAction {
+  @apply flex w-full items-center justify-center lg:w-auto lg:shrink-0 lg:justify-end;
+}
+
+.nbBottom {
+  @apply m-0 bg-primary;
+}
+
+.nbBottom__wrap {
+  @apply overflow-x-auto;
+}
+
+.nbNav {
+  @apply flex min-h-[46px] w-max min-w-full items-center justify-start gap-7 px-2 sm:gap-9 lg:min-h-[60px] lg:justify-center lg:gap-14 lg:px-0;
+}
+
+.nbNav__link {
+  @apply whitespace-nowrap text-[13px] font-medium leading-none text-white no-underline transition-colors duration-200 sm:text-[15px] lg:text-[17px];
+}
+
+.nbNav__link:hover {
+  @apply text-accent;
+}

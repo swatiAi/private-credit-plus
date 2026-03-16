@@ -1,0 +1,90 @@
+.hmNumSec {
+  @apply relative overflow-hidden bg-surface-light bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/home/numbers-bg.webp");
+}
+
+.hmNumSec__overlay {
+  @apply relative w-full bg-white/30;
+}
+
+.hmNumSec__wrap {
+  @apply py-12 sm:py-14 md:py-16 lg:py-20 xl:py-24;
+}
+
+.hmNumSec__grid {
+  @apply grid items-center gap-8 lg:gap-10 xl:grid-cols-[420px_minmax(0,1fr)] 2xl:grid-cols-[470px_minmax(0,1fr)];
+}
+
+.hmNumSec__left {
+  @apply flex items-center justify-start xl:-ml-6 2xl:-ml-10;
+}
+
+.hmNumSec__title {
+  @apply m-0 uppercase leading-[0.9] tracking-[-0.05em];
+}
+
+.hmNumSec__titleBlack,
+.hmNumSec__titleAccent {
+  @apply block text-[34px] font-bold sm:text-[46px] md:text-[58px] xl:text-[78px] 2xl:text-[80px];
+}
+
+.hmNumSec__titleBlack {
+  @apply text-bg-dark;
+}
+
+.hmNumSec__titleAccent {
+  @apply italic text-primary;
+}
+
+/* Cards container */
+.hmNumSec__right {
+  @apply grid grid-cols-5 justify-center gap-4 xl:gap-5 2xl:gap-6;
+}
+
+/* Card */
+.hmNumCard {
+  @apply flex flex-col justify-center items-start
+  w-[200px] h-[316px]
+  px-5 pt-10 pb-6;
+}
+
+/* Icon */
+.hmNumCard__icon {
+  @apply mb-6 block text-[26px] leading-none;
+}
+
+/* Big number */
+.hmNumCard__value {
+  @apply mb-3 mt-0 text-[58px] font-bold leading-[0.95] tracking-[-0.05em];
+}
+
+/* Description text */
+.hmNumCard__text {
+  @apply m-0 text-[14px] font-medium leading-[1.15];
+}
+
+.hmNumCard__line {
+  @apply block;
+}
+
+/* Accent card */
+.hmNumCard--accent {
+  @apply bg-accent;
+}
+
+.hmNumCard--accent .hmNumCard__icon,
+.hmNumCard--accent .hmNumCard__value,
+.hmNumCard--accent .hmNumCard__text {
+  @apply text-deep-black;
+}
+
+/* Purple card */
+.hmNumCard--primary {
+  @apply bg-primary;
+}
+
+.hmNumCard--primary .hmNumCard__icon,
+.hmNumCard--primary .hmNumCard__value,
+.hmNumCard--primary .hmNumCard__text {
+  @apply text-white;
+}

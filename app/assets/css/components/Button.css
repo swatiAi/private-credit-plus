@@ -1,0 +1,48 @@
+.uiBtn {
+  @apply inline-flex cursor-pointer select-none items-center justify-center gap-2 whitespace-nowrap border-0
+  text-center font-semibold uppercase leading-none no-underline outline-none transition-colors duration-200;
+  font-family: inherit;
+}
+
+.uiBtn__label {
+  @apply block;
+}
+
+.uiBtn__spinner {
+  @apply shrink-0;
+}
+
+/* sizes */
+.uiBtn--small {
+  @apply min-h-11 px-5 text-[14px];
+}
+
+.uiBtn--regular {
+  @apply min-h-12 px-6 text-[15px] md:min-h-[54px] md:px-7 md:text-[16px];
+}
+
+.uiBtn--large {
+  @apply min-h-[52px] px-6 text-[15px] md:min-h-[58px] md:px-8 md:text-[17px];
+}
+
+/* variants */
+.uiBtn--accent {
+  @apply bg-accent text-deep-black;
+}
+
+.uiBtn--accent:hover {
+  @apply brightness-95;
+}
+
+.uiBtn--primary {
+  @apply bg-primary text-white;
+}
+
+.uiBtn--primary:hover {
+  @apply brightness-105;
+}
+
+/* states */
+.uiBtn--loading {
+  @apply pointer-events-none opacity-80;
+}

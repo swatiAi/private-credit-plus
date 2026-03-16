@@ -1,0 +1,45 @@
+.hmParticipants {
+  @apply relative overflow-hidden bg-surface-light bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/home/numbers-bg.webp");
+}
+
+.hmParticipants__wrap {
+  @apply py-12 sm:py-14 md:py-16 lg:py-20 xl:py-24;
+}
+
+.hmParticipants__head {
+  @apply flex justify-center text-center;
+}
+
+.hmParticipants__title {
+  @apply m-0 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center uppercase leading-[0.92] tracking-[-0.05em];
+}
+
+.hmParticipants__titleBlack,
+.hmParticipants__titleItalic {
+  @apply block text-[34px] sm:text-[42px] md:text-[52px] lg:text-[64px] xl:text-[72px];
+}
+
+.hmParticipants__titleBlack {
+  @apply font-extrabold text-deep-black;
+}
+
+.hmParticipants__titleItalic {
+  @apply font-normal italic text-deep-black;
+}
+
+.hmParticipants__rows {
+  @apply mx-auto mt-8 flex max-w-[1440px] flex-col gap-5 sm:mt-10 sm:gap-6 lg:mt-12 lg:gap-7;
+}
+
+.hmParticipants__row {
+  @apply flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:gap-5 lg:flex-nowrap lg:gap-6;
+}
+
+.hmParticipants__card {
+  @apply flex h-[74px] w-[102px] shrink-0 items-center justify-center rounded-[14px] bg-white/50 px-3 py-3 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.22)] backdrop-blur-[2px] sm:h-[88px] sm:w-[122px] md:h-[100px] md:w-[138px] lg:h-[110px] lg:w-[150px] xl:h-[120px] xl:w-[165px];
+}
+
+.hmParticipants__logo {
+  @apply block max-h-[42px] max-w-[78px] object-contain sm:max-h-[52px] sm:max-w-[92px] md:max-h-[62px] md:max-w-[108px] lg:max-h-[72px] lg:max-w-[122px] xl:max-h-[82px] xl:max-w-[138px];
+}

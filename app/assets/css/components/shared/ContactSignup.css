@@ -1,0 +1,56 @@
+.contactSignup {
+  @apply relative overflow-hidden bg-surface-light bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/home/numbers-bg.webp");
+}
+
+.contactSignup__wrap {
+  @apply grid w-full grid-cols-1 gap-10 py-12 sm:gap-12 sm:py-14 lg:grid-cols-2 lg:gap-0 lg:py-14 xl:py-16;
+}
+
+.contactSignup__left {
+  @apply flex flex-col justify-start px-4 sm:px-6 lg:pr-6 lg:pl-9 xl:pr-8;
+}
+
+.contactSignup__title {
+  @apply m-0 text-[34px] font-semibold leading-none text-deep-black sm:text-[40px] md:text-[44px] xl:text-[48px];
+}
+
+.contactSignup__infoList {
+  @apply mt-8 flex flex-col gap-5 sm:mt-10 sm:gap-6 lg:mt-12;
+}
+
+.contactSignup__infoItem {
+  @apply flex items-center gap-4 sm:gap-[18px];
+}
+
+.contactSignup__iconWrap {
+  @apply flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent sm:h-[54px] sm:w-[54px];
+}
+
+.contactSignup__icon {
+  @apply text-[18px] text-deep-black sm:text-[20px];
+}
+
+.contactSignup__infoText {
+  @apply m-0 text-[20px] font-normal leading-tight text-deep-black sm:text-[24px] md:text-[26px] xl:text-[30px];
+}
+
+.contactSignup__right {
+  @apply flex flex-col px-4 sm:px-6 lg:pl-[68px] lg:pr-10;
+}
+
+.contactSignup__formTitle {
+  @apply m-0 text-[28px] font-normal leading-none text-deep-black sm:text-[32px] xl:text-[36px];
+}
+
+.contactSignup__form {
+  @apply mt-6 flex max-w-full flex-col gap-4 sm:mt-8 lg:max-w-[560px];
+}
+
+.contactSignup__input {
+  @apply h-14 w-full border border-slate-600/55 bg-transparent px-4 text-[18px] text-deep-black outline-none placeholder:text-black/40 sm:h-16 sm:px-5 sm:text-[20px] lg:h-[78px] lg:px-[26px] lg:text-[22px];
+}
+
+.contactSignup__button {
+  @apply mt-1 flex h-14 w-full items-center justify-center border-0 bg-accent text-[20px] font-medium text-deep-black sm:h-16 sm:w-[200px] sm:text-[24px] lg:h-[68px] lg:w-[220px] lg:text-[28px];
+}

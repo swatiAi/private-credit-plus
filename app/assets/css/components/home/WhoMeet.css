@@ -1,0 +1,121 @@
+/* =========================
+   PART 1
+========================= */
+
+.whoMeet {
+  @apply grid w-full grid-cols-1 overflow-hidden lg:min-h-[720px] lg:grid-cols-[35%_65%];
+}
+
+.whoMeet__left {
+  @apply flex items-center justify-center bg-primary px-5 py-12 sm:px-6 md:px-8 lg:py-0;
+}
+
+.whoMeet__title {
+  @apply m-0 uppercase leading-[0.9] tracking-[-0.05em] text-center lg:text-left;
+}
+
+.whoMeet__titleLine {
+  @apply block text-[42px] font-extrabold text-accent sm:text-[56px] md:text-[72px] xl:text-[92px];
+}
+
+.whoMeet__titleLine--italic {
+  @apply italic;
+}
+
+.whoMeet__right {
+  @apply relative overflow-hidden;
+}
+
+.whoMeet__image {
+  @apply block h-full min-h-[420px] w-full object-cover lg:min-h-[720px];
+}
+
+.whoMeet__overlay {
+  @apply absolute inset-0 bg-black/20;
+}
+
+.whoMeet__content {
+  @apply absolute left-4 right-4 bottom-6 flex flex-col items-start gap-4 sm:left-6 sm:right-6 sm:bottom-8 md:left-8 md:right-8 lg:left-[12%] lg:right-auto lg:bottom-[-4%] lg:gap-[18px] lg:transition-[left,bottom] lg:duration-700 lg:ease-[cubic-bezier(0.22,1,0.36,1)];
+}
+
+.whoMeet__label {
+  @apply m-0 text-[34px] font-semibold leading-none text-accent sm:text-[42px] md:text-[52px] lg:text-[84px] lg:transition-[font-size] lg:duration-700 lg:ease-[cubic-bezier(0.22,1,0.36,1)];
+}
+
+.whoMeet__tags {
+  @apply flex max-w-full flex-wrap gap-x-3 gap-y-2 opacity-100 translate-y-0 sm:gap-x-[12px] sm:gap-y-[10px] lg:max-w-[800px] lg:translate-y-4 lg:opacity-0 lg:transition-[opacity,transform] lg:duration-700 lg:ease-[cubic-bezier(0.22,1,0.36,1)];
+}
+
+.whoMeet__tag {
+  @apply rounded-full bg-primary px-4 py-2 text-[14px] leading-none text-white sm:px-5 sm:py-3 sm:text-[16px] lg:whitespace-nowrap lg:px-[22px] lg:py-[14px] lg:text-[18px];
+}
+
+.whoMeet:hover .whoMeet__content {
+  @apply lg:left-[8%] lg:bottom-[22%];
+}
+
+.whoMeet:hover .whoMeet__label {
+  @apply lg:text-[48px];
+}
+
+.whoMeet:hover .whoMeet__tags {
+  @apply lg:translate-y-0 lg:opacity-100;
+}
+
+/* =========================
+   PART 2 + PART 3
+========================= */
+
+.whoMeetDual {
+  @apply grid w-full grid-cols-1 overflow-hidden lg:min-h-[720px] lg:grid-cols-2;
+}
+
+.whoMeetDual__panel {
+  @apply relative overflow-hidden;
+}
+
+.whoMeetDual__image {
+  @apply block h-full min-h-[420px] w-full object-cover lg:min-h-[720px];
+}
+
+.whoMeetDual__overlay {
+  @apply absolute inset-0 bg-black/20;
+}
+
+.whoMeetDual__content {
+  @apply absolute left-4 right-4 bottom-6 flex flex-col items-start gap-4 sm:left-6 sm:right-6 sm:bottom-8 md:left-8 md:right-8 lg:left-[6%] lg:right-auto lg:bottom-[-4%] lg:gap-[18px] lg:transition-[left,bottom] lg:duration-700 lg:ease-[cubic-bezier(0.22,1,0.36,1)];
+}
+
+.whoMeetDual__label {
+  @apply m-0 w-full max-w-[720px]
+  not-first:text-[40px] font-semibold leading-[0.9]
+  text-accent
+  sm:text-[52px]
+  md:text-[64px]
+  lg:text-[84px]
+  xl:text-[92px]
+  origin-bottom-left scale-100
+  transition-transform duration-700
+  ease-[cubic-bezier(0.22,1,0.36,1)]
+  will-change-transform;
+}
+
+.whoMeetDual__tags {
+  @apply flex max-w-full flex-wrap gap-x-3 gap-y-2 opacity-100 translate-y-0 sm:gap-x-[12px] sm:gap-y-[10px] lg:max-w-[820px] lg:translate-y-4 lg:opacity-0 lg:transition-[opacity,transform] lg:duration-700 lg:ease-[cubic-bezier(0.22,1,0.36,1)] lg:will-change-transform;
+}
+
+.whoMeetDual__tag {
+  @apply rounded-full bg-primary px-4 py-2 text-[14px] leading-none text-white sm:px-5 sm:py-3 sm:text-[16px] lg:whitespace-nowrap lg:px-[22px] lg:py-[14px] lg:text-[18px];
+}
+
+.whoMeetDual__panel:hover .whoMeetDual__content {
+  @apply lg:bottom-[20%] lg:left-[6%];
+}
+
+.whoMeetDual__panel:hover .whoMeetDual__label {
+  @apply lg:scale-[0.57];
+}
+
+.whoMeetDual__panel:hover .whoMeetDual__tags {
+  @apply lg:translate-y-0 lg:opacity-100;
+}

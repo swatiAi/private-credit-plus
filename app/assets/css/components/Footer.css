@@ -1,0 +1,100 @@
+.ft {
+  @apply relative min-h-[706px] overflow-hidden bg-deep-black;
+}
+
+.ft::before {
+  content: "";
+  @apply absolute inset-0 z-[1] bg-cover bg-[center_115%] bg-no-repeat;
+  background-image: url("/images/footer/footer-bg.webp");
+}
+
+
+.ft__wrap {
+  @apply relative mx-auto w-full max-w-[1710px] px-6 pt-[92px] pb-[170px]
+  sm:px-8
+  lg:px-10
+  xl:px-[70px];
+}
+
+.ft__grid {
+  @apply relative z-[4] grid grid-cols-1 gap-10
+  md:grid-cols-2 md:gap-12
+  xl:grid-cols-[1.55fr_1fr_0.8fr_0.8fr] xl:items-start xl:gap-[86px];
+}
+
+.ft__brandCol,
+.ft__contactCol,
+.ft__linksCol,
+.ft__officeCol {
+  @apply relative z-[4];
+}
+
+.ft__brand {
+  @apply inline-flex;
+}
+
+.ft__logo {
+  @apply h-auto w-[290px] object-contain
+  sm:w-[320px]
+  xl:w-[360px];
+}
+
+.ft__socials {
+  @apply mt-[88px] flex flex-wrap items-center gap-8;
+}
+
+.ft__social {
+  @apply inline-flex items-center justify-center text-accent no-underline transition-all duration-200;
+}
+
+.ft__social:hover {
+  @apply -translate-y-[2px] text-white;
+}
+
+.ft__socialIcon {
+  @apply text-[34px] leading-none;
+}
+
+.ft__title {
+  @apply m-0 text-[30px] font-bold leading-none text-accent;
+}
+
+.ft__contactList {
+  @apply mt-8 flex flex-col gap-4;
+}
+
+.ft__contactItem {
+  @apply flex items-start gap-4 text-[18px] font-medium leading-[1.18] text-white;
+}
+
+.ft__contactIcon {
+  @apply mt-[3px] shrink-0 text-[18px] text-white;
+}
+
+.ft__links {
+  @apply mt-8 flex flex-col gap-[2px];
+}
+
+.ft__ctaWrap {
+  @apply mt-[68px];
+}
+
+.ft__link {
+  @apply text-[18px] font-medium leading-[1.18] text-white no-underline transition-colors duration-200;
+}
+
+.ft__link:hover {
+  @apply text-accent;
+}
+
+.ft__officeText {
+  @apply mt-8 m-0 text-[18px] font-medium leading-[1.22] text-white;
+}
+
+.ft__wordmark {
+  @apply pointer-events-none absolute left-1/2 bottom-[-36px] z-[3] -translate-x-1/2;
+}
+
+.ft__wordmarkImg {
+  @apply block h-auto w-[1750px] max-w-none opacity-[0.80];
+}

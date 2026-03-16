@@ -1,0 +1,28 @@
+.hmVenue {
+  @apply grid w-full grid-cols-1 overflow-hidden lg:min-h-[620px] lg:grid-cols-[58%_42%];
+}
+
+.hmVenue__media {
+  @apply relative overflow-hidden;
+}
+
+.hmVenue__image {
+  @apply block h-full min-h-[320px] w-full object-cover sm:min-h-[420px] lg:min-h-[620px];
+}
+
+.hmVenue__content {
+  @apply relative flex items-center bg-primary bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/home/expect-bg.webp");
+}
+
+.hmVenue__contentInner {
+  @apply w-full px-5 py-12 sm:px-8 sm:py-14 md:px-10 md:py-16 lg:px-12 lg:py-0 xl:px-16;
+}
+
+.hmVenue__eyebrow {
+  @apply m-0 text-[34px] font-light leading-none tracking-[-0.03em] text-accent sm:text-[46px] md:text-[58px] lg:text-[68px] xl:text-[76px];
+}
+
+.hmVenue__title {
+  @apply mb-0 mt-6 max-w-full text-[40px] font-semibold leading-[0.95] tracking-[-0.04em] text-accent sm:mt-8 sm:text-[52px] md:text-[64px] lg:max-w-[620px] lg:text-[72px] xl:mt-10 xl:max-w-[760px] xl:text-[86px];
+}

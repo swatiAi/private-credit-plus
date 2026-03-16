@@ -1,0 +1,114 @@
+.partnerPage {
+  @apply w-full bg-surface-light;
+}
+
+/* ===== Listing ===== */
+
+.partnerListing {
+  @apply bg-surface-light py-14 sm:py-16 lg:py-20 xl:py-24;
+}
+
+.partnerListing__wrap {
+  @apply max-w-[1500px];
+}
+
+.partnerListing__head {
+  @apply flex justify-center text-center;
+}
+
+.partnerListing__title {
+  @apply m-0 text-[46px] font-extrabold uppercase leading-none tracking-[-0.04em] text-primary sm:text-[58px] md:text-[72px] lg:text-[86px];
+}
+
+.partnerListing__cards {
+  @apply mt-10 flex flex-col gap-8 sm:mt-12 sm:gap-10 lg:mt-14 lg:gap-12;
+}
+
+/* ===== Card ===== */
+
+.partnerCard {
+  @apply relative bg-[rgba(245,241,247,0.9)] px-6 py-10 sm:px-8 sm:py-12 lg:px-10 lg:py-14;
+}
+
+.partnerCard__line {
+  @apply absolute left-0 right-0 top-0 h-[1px] bg-[rgba(188,164,82,0.7)];
+}
+
+.partnerCard__badge {
+  @apply absolute right-6 top-0 flex h-[28px] min-w-[96px] -translate-y-1/2 items-center justify-center bg-cover bg-center bg-no-repeat px-3 sm:right-8 lg:right-10;
+}
+
+.partnerCard__badge--gold {
+  background-image: url("/images/partner/tag-gold.png");
+}
+
+.partnerCard__badge--silver {
+  background-image: url("/images/partner/tag-silver.png");
+}
+
+.partnerCard__badge--bronze {
+  background-image: url("/images/partner/tag-bronze.png");
+}
+
+.partnerCard__badgeText {
+  @apply text-[10px] font-medium leading-none text-black;
+}
+
+.partnerCard__grid {
+  @apply grid grid-cols-1 items-center gap-8 lg:grid-cols-[230px_1fr] lg:gap-12;
+}
+
+.partnerCard__logoWrap {
+  @apply flex items-center justify-start;
+}
+
+.partnerCard__logo {
+  @apply h-auto w-full max-w-[200px] object-contain lg:max-w-[220px];
+}
+
+.partnerCard__content {
+  @apply min-w-0;
+}
+
+.partnerCard__name {
+  @apply m-0 text-[26px] font-semibold leading-[1.2] text-black sm:text-[28px] lg:text-[30px];
+}
+
+.partnerCard__desc {
+  @apply mt-3 max-w-[980px] text-[12px] leading-[1.55] text-black/75 sm:text-[13px] lg:text-[14px];
+}
+
+.partnerCard__link {
+  @apply mt-6 inline-flex items-center gap-2 text-[13px] font-medium no-underline text-[#ff4b8a] transition-opacity duration-300 hover:opacity-80;
+}
+
+.partnerCard__linkArrow {
+  @apply text-[14px] leading-none;
+}
+
+/* ===== CTA ===== */
+
+.partnerCta {
+  @apply bg-surface-light pb-14 sm:pb-16 lg:pb-24 xl:pb-28;
+}
+
+.partnerCta__wrap {
+  @apply flex justify-center;
+}
+
+.partnerCta__box {
+  @apply w-full max-w-[1280px] bg-cover bg-center bg-no-repeat px-6 py-12 text-center sm:px-10 sm:py-14 lg:px-16 lg:py-16;
+  background-image: url("/images/partner/partner-cta-bg.webp");
+}
+
+.partnerCta__title {
+  @apply m-0 text-[40px] font-extrabold uppercase leading-none tracking-[-0.04em] text-accent sm:text-[50px] md:text-[64px] lg:text-[76px];
+}
+
+.partnerCta__text {
+  @apply mx-auto mt-4 max-w-[760px] text-[16px] leading-[1.45] text-white sm:text-[18px] lg:text-[20px];
+}
+
+.partnerCta__actions {
+  @apply mt-8 flex justify-center;
+}

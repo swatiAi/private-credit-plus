@@ -1,0 +1,98 @@
+.hmThemes {
+  @apply relative overflow-hidden bg-surface-light bg-cover bg-center bg-no-repeat;
+  background-image: url("/images/home/numbers-bg.webp");
+}
+
+.hmThemes__wrap {
+  @apply py-12 sm:py-14 lg:py-20 xl:py-24;
+}
+
+.hmThemes__head {
+  @apply flex justify-center text-center;
+}
+
+.hmThemes__title {
+  @apply m-0 flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center uppercase leading-[0.92] tracking-[-0.05em] sm:gap-x-3;
+}
+
+.hmThemes__titleBlack,
+.hmThemes__titleItalic {
+  @apply block text-[34px] sm:text-[46px] md:text-[58px] lg:text-[74px] xl:text-[88px];
+}
+
+.hmThemes__titleBlack {
+  @apply font-extrabold text-deep-black;
+}
+
+.hmThemes__titleItalic {
+  @apply italic font-normal text-deep-black;
+}
+
+.hmThemes__rows {
+  @apply mx-auto mt-8 flex max-w-[1680px] flex-col gap-4 sm:mt-10 sm:gap-5 lg:mt-12 lg:gap-6;
+}
+
+.hmThemes__row {
+  @apply flex flex-col items-stretch justify-center gap-4 md:flex-row md:flex-wrap md:items-center md:gap-5 lg:gap-6;
+}
+
+.hmThemePill {
+  @apply inline-flex min-h-[54px] w-full items-center justify-start gap-3 rounded-full px-5 py-3 text-left sm:min-h-[58px] sm:px-6 md:w-auto md:max-w-full md:justify-center md:gap-4 md:text-center whitespace-nowrap;
+}
+
+.hmThemePill__icon {
+  @apply h-6 w-6 shrink-0 object-contain sm:h-7 sm:w-7;
+}
+
+.hmThemePill__text {
+  @apply whitespace-nowrap text-[14px] font-normal leading-[1.15] sm:text-[15px] lg:text-[16px];
+}
+
+.hmThemePill--accent {
+  @apply bg-accent text-deep-black;
+}
+
+.hmThemePill--primary {
+  @apply bg-primary text-white;
+}
+
+/* desktop widths */
+.hmThemePill--w1 {
+  @apply md:w-auto xl:w-[430px];
+}
+
+.hmThemePill--w2 {
+  @apply md:w-auto xl:w-[378px];
+}
+
+.hmThemePill--w3 {
+  @apply md:w-auto xl:w-[404px];
+}
+
+.hmThemePill--w4 {
+  @apply md:w-auto xl:w-[394px];
+}
+
+.hmThemePill--w5 {
+  @apply md:w-auto xl:w-[364px];
+}
+
+.hmThemePill--w6 {
+  @apply md:w-auto xl:w-[370px];
+}
+
+.hmThemePill--w7 {
+  @apply md:w-auto xl:w-[290px];
+}
+
+.hmThemePill--w8 {
+  @apply md:w-auto xl:w-[458px];
+}
+
+.hmThemePill--w9 {
+  @apply md:w-auto xl:w-[342px];
+}
+
+.hmThemePill--w10 {
+  @apply md:w-auto xl:w-[320px];
+}
